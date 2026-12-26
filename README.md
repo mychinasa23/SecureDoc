@@ -34,5 +34,41 @@
 ### 1. Скачайте проект
 
 ```bash
-git clone https://mychinasa23.github.io/SecureDoc/
-cd 
+git clone https://mychinasa23.github.io/SecureDoc.git
+cd SecureDoc
+
+### 2. Создайте виртуальное окружение
+
+# Windows
+python -m venv .venv
+.venv\Scripts\activate
+
+# Linux / macOS
+python3 -m venv .venv
+source .venv/bin/activate
+
+### 3. Установите зависимости
+
+pip install -r requirements.txt
+
+### 4. Создайте файл .env с токеном
+
+Вариант через терминал:
+
+echo BOT_TOKEN=ваш_токен_от_BotFather > .env
+echo DB_PATH=bot_database.db >> .env
+echo TEMP_DIR=temp_files >> .env
+
+Или создайте файл .env в блокноте и вставьте:
+
+BOT_TOKEN=ваш_токен_от_BotFather
+DB_PATH=bot_database.db
+TEMP_DIR=temp_files
+
+Как получить токен: напишите @BotFather в Telegram → /newbot → укажите имя бота → скопируйте токен.
+
+⚠️ Файл .env не коммитится в репозиторий (добавлен в .gitignore). Никому не показывайте токен.
+
+### 5. Запустите бота
+
+python bot.py
