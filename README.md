@@ -36,6 +36,7 @@
 ```bash
 git clone https://mychinasa23.github.io/SecureDoc.git
 cd SecureDoc
+```
 
 ### 2. Создайте виртуальное окружение
 
