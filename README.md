@@ -40,6 +40,7 @@ cd SecureDoc
 
 ### 2. Создайте виртуальное окружение
 
+```
 # Windows
 python -m venv .venv
 .venv\Scripts\activate
@@ -47,24 +48,31 @@ python -m venv .venv
 # Linux / macOS
 python3 -m venv .venv
 source .venv/bin/activate
+```
 
 ### 3. Установите зависимости
 
+```
 pip install -r requirements.txt
+```
 
 ### 4. Создайте файл .env с токеном
 
 Вариант через терминал:
 
+```
 echo BOT_TOKEN=ваш_токен_от_BotFather > .env
 echo DB_PATH=bot_database.db >> .env
 echo TEMP_DIR=temp_files >> .env
+```
 
 Или создайте файл .env в блокноте и вставьте:
 
+```
 BOT_TOKEN=ваш_токен_от_BotFather
 DB_PATH=bot_database.db
 TEMP_DIR=temp_files
+```
 
 Как получить токен: напишите @BotFather в Telegram → /newbot → укажите имя бота → скопируйте токен.
 
