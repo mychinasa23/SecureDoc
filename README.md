@@ -33,3 +33,6 @@
 
 ### 1. Скачайте проект
 
+```bash
+git clone https://mychinasa23.github.io/SecureDoc/
+cd 
